@@ -1,0 +1,6 @@
+{
+  "name": "Master the Verb To Be",
+  "description": "Aplicación interactiva y gamificada para enseñar y practicar el verbo To Be (am, is, are) en inglés para hispanohablantes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
